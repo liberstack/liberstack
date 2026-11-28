@@ -7,10 +7,10 @@ Meu nome é Guilherme Ribeiro, desenvolvedor web com foco em JavaScript, interfa
 
 
 ## Códigos e Projetos  
-[GitHub ↗](https://github.com/liberstack)      
 [Youtube ↗](https://youtube.com/@liberstack)        
-[EPUB Workflow ↗](https://liberstack.github.io/pandoc)        
-[DEV Library ↗](https://github.com/liberstack/dev-lib)
+[EPUB Workflow: Aprenda a criar eBooks com Markdown e Pandoc ↗](https://liberstack.github.io/pandoc)   
+[Introdução Git, GitHub e Primeiro Commit ↗](https://liberstack.github.io/pandoc)   
+[DEV Library: Boilerplates + Documentação ↗](https://github.com/liberstack/dev-lib)
  
 
 
