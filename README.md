@@ -13,7 +13,7 @@ Meu nome é Guilherme Ribeiro, desenvolvedor web com foco em JavaScript, interfa
 
 [YouTube ↗](https://youtube.com/@liberstack) Conteúdo e vídeos gratuitos sobre programação.         
 
-[DEV Library ↗](https://liberstack.github.io/ebooks) Códigos e Repositórios com acesso privado, boilerplates e documentação avançada.      
+[DEV Library ↗](https://liberstack.github.io/dev-lib) Códigos e Repositórios com acesso privado, boilerplates e documentação avançada.      
 
 
 ## Contato 
