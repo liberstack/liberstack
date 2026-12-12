@@ -1,6 +1,6 @@
 # Liberstack
 
-Meu nome é Guilherme Ribeiro, desenvolvedor com experiência em JavaScript e Python. Tenho interesse na construção de aplicações web, websites, landing pages, SPA, automações/pipelines, integrações APIs, documentação técnica e produtos digitais. Também desenvolvo e-books sobre programação e ferramentas como Git, GitHub, Markdown e Pandoc. Meu objetivo é explorar a interseção entre desenvolvimento, interfaces e criação de produtos digitais. 
+Meu nome é Guilherme Ribeiro, desenvolvedor com experiência em JavaScript e Python. Tenho interesse na construção de aplicações web, websites, landing pages, SPA, automações/pipelines, integrações APIs, versionamento de código, documentação técnica e produtos digitais. Também desenvolvo e-books sobre programação e ferramentas como Git, GitHub, Markdown e Pandoc. Meu objetivo é explorar a interseção entre desenvolvimento, interfaces e criação de produtos digitais. 
 
 
 
