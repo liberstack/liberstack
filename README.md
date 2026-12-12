@@ -19,7 +19,7 @@ Meu nome é Guilherme Ribeiro, desenvolvedor com experiência em JavaScript e Py
 [🎓resources-scraper ↗](https://github.com/liberstack/resources-scraper/blob/main/data/resources.md) Pipeline automatizado para descobrir, coletar e organizar recursos gratuitos de aprendizado de programação.
 
 
-[🎬YouTube ↗](https://youtube.com/@liberstack) Conteúdo e vídeos gratuitos sobre programação.         
+[📌YouTube ↗](https://youtube.com/@liberstack) Conteúdo e vídeos gratuitos sobre programação.         
 
 
 
