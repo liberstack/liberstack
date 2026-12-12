@@ -8,7 +8,7 @@ Meu nome é Guilherme Ribeiro, desenvolvedor com experiência em JavaScript e Py
 ## Projetos  
 
  
-[STORE ↗](https://liberstack.github.io/store) Uma plataforma independente dedicada à produção e comercialização de ebooks técnicos e materiais digitais sobre programação web, JavaScript, HTML, CSS, Git, GitHub, VS Code, Markdown, Python e desenvolvimento de produtos digitais. Encontre conteúdos práticos, tutoriais e materiais de estudo voltados para desenvolvedores, estudantes e entusiastas da tecnologia. Todos os materiais são produzidos de forma independente, com foco no aprendizado, na documentação e na aplicação prática do conhecimento.  
+[STORE ↗](https://liberstack.github.io/store) Uma plataforma independente dedicada à produção e comercialização de ebooks técnicos e materiais digitais sobre programação web, JavaScript, HTML, CSS, Git, GitHub, VS Code, Markdown, Python e desenvolvimento de produtos digitais.     
 
 
 
