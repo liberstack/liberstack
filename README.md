@@ -13,7 +13,7 @@ Meu nome é Guilherme Ribeiro, desenvolvedor com experiência em JavaScript e Py
 
 
 
-[📰News Scraper ↗](https://github.com/liberstack/news-scraper/blob/main/data/news.md) Coleta notícias, releases, projetos, tutoriais, perguntas e conteúdo de carreira sobre programação em APIs e feeds públicos, filtra por palavra-chave e exporta em Markdown, CSV, Excel e JSON.
+[📰News Scraper ↗](https://github.com/liberstack/news-scraper/blob/main/data/news.md) Coleta notícias, releases, projetos, tutoriais, perguntas e conteúdo de carreira sobre programação em APIs e feeds públicos, filtra por palavra-chave e exporta em Markdown e JSON.
 
 
 [🎓Resources Scraper ↗](https://github.com/liberstack/resources-scraper/blob/main/data/resources.md) Pipeline automatizado para descobrir, coletar e organizar recursos gratuitos de aprendizado de programação.
