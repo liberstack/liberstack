@@ -1,14 +1,14 @@
 # Liberstack
 
 
-## 📚 STORE
+## 📚 Store
 
 [Store ↗](https://liberstack.github.io/store) Uma plataforma independente dedicada à produção e comercialização de ebooks técnicos e materiais digitais sobre programação web, JavaScript, HTML, CSS, Git, GitHub, VS Code, Markdown, Python e desenvolvimento de produtos digitais.     
 
-## 📰 NEWS SCRAPER
+## 📰 News Scraper
 [News Scraper ↗](https://github.com/liberstack/news-scraper/blob/main/data/news.md) Coleta notícias, releases, projetos, tutoriais, perguntas e conteúdo de carreira sobre programação em APIs e feeds públicos, filtra por palavra-chave e exporta em Markdown e JSON.
 
-## 🎓 RESOURCES SCRAPER
+## 🎓 Resources Scraper
 [Resources Scraper ↗](https://github.com/liberstack/resources-scraper/blob/main/data/resources.md) Pipeline automatizado para descobrir, coletar e organizar recursos gratuitos de aprendizado de programação.
 
 
