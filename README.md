@@ -11,7 +11,7 @@
 ## 🎓 Resources Scraper
 [Resources Scraper ↗](https://github.com/liberstack/resources-scraper/blob/main/data/resources.md) Pipeline automatizado para descobrir, coletar e organizar recursos gratuitos de aprendizado de programação.
 
-## YouTube Channel 
+## 🔴 YouTube Channel 
 [YouTube ↗](https://www.youtube.com/@liberstack) Conteúdo, tutoriais e vídeos gratuitos.
 
 
