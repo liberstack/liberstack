@@ -5,7 +5,7 @@
 
 
 ## EBOOKS sobre programação, JavaScript, HTML, CSS, Git, GitHub, VS Code, Markdown, Python e desenvolvimento de produtos digitais.    
-[📚 Store ↗](https://liberstack.github.io/store) Uma plataforma independente dedicada à produção e comercialização de ebooks técnicos e materiais digitais sobre programação web, JavaScript, HTML, CSS, Git, GitHub, VS Code, Markdown, Python e desenvolvimento de produtos digitais.     
+[📚 Store ↗](https://liberstack.github.io/store) 
 
 ## Coleta notícias, releases, projetos, tutoriais, perguntas e conteúdo de carreira sobre programação em APIs e feeds públicos.
 [📰 News Scraper ↗](https://github.com/liberstack/news-scraper/blob/main/data/news.md) 
