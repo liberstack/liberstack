@@ -1,18 +1,20 @@
 # Liberstack
 
 
-## 📚 Store
 
-[Store ↗](https://liberstack.github.io/store) Uma plataforma independente dedicada à produção e comercialização de ebooks técnicos e materiais digitais sobre programação web, JavaScript, HTML, CSS, Git, GitHub, VS Code, Markdown, Python e desenvolvimento de produtos digitais.     
 
-## 📰 News Scraper
-[News Scraper ↗](https://github.com/liberstack/news-scraper/blob/main/data/news.md) Coleta notícias, releases, projetos, tutoriais, perguntas e conteúdo de carreira sobre programação em APIs e feeds públicos, filtra por palavra-chave e exporta em Markdown e JSON.
 
-## 🎓 Resources Scraper
-[Resources Scraper ↗](https://github.com/liberstack/resources-scraper/blob/main/data/resources.md) Pipeline automatizado para descobrir, coletar e organizar recursos gratuitos de aprendizado de programação.
+## EBOOKS sobre programação, JavaScript, HTML, CSS, Git, GitHub, VS Code, Markdown, Python e desenvolvimento de produtos digitais.    
+[📚 Store ↗](https://liberstack.github.io/store) Uma plataforma independente dedicada à produção e comercialização de ebooks técnicos e materiais digitais sobre programação web, JavaScript, HTML, CSS, Git, GitHub, VS Code, Markdown, Python e desenvolvimento de produtos digitais.     
 
-## 🔴 YouTube Channel 
-[YouTube ↗](https://www.youtube.com/@liberstack) Conteúdo, tutoriais e vídeos gratuitos.
+## Coleta notícias, releases, projetos, tutoriais, perguntas e conteúdo de carreira sobre programação em APIs e feeds públicos.
+[📰 News Scraper ↗](https://github.com/liberstack/news-scraper/blob/main/data/news.md) 
+
+## Pipeline automatizado para descobrir, coletar e organizar recursos gratuitos de aprendizado de programação.
+[🎓 Resources Scraper ↗](https://github.com/liberstack/resources-scraper/blob/main/data/resources.md) 
+
+## Conteúdo, tutoriais e vídeos gratuitos.
+[🔴 YouTube ↗](https://www.youtube.com/@liberstack)     
 
 
 
