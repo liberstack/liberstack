@@ -4,17 +4,19 @@
 
 
 
-## EBOOKS sobre programação, JavaScript, HTML, CSS, Git, GitHub, VS Code, Markdown, Python e desenvolvimento de produtos digitais.    
-[📚 Store ↗](https://liberstack.github.io/store) 
+[Notion devnotes](https://scratch-elf-170.notion.site/devnotes-4396106836c180d6abe2c1f87e5e39da)
 
-## Coleta notícias, releases, projetos, tutoriais, perguntas e conteúdo de carreira sobre programação em APIs e feeds públicos.
-[📰 News Scraper ↗](https://github.com/liberstack/news-scraper/blob/main/data/news.md) 
 
-## Pipeline automatizado para descobrir, coletar e organizar recursos gratuitos de aprendizado de programação.
-[🎓 Resources Scraper ↗](https://github.com/liberstack/resources-scraper/blob/main/data/resources.md) 
+[EBooks ↗](https://liberstack.github.io/store) 
 
-## Conteúdo, tutoriais e vídeos gratuitos.
-[🔴 YouTube ↗](https://www.youtube.com/@liberstack)     
+
+[News Scraper Pipeline ↗](https://github.com/liberstack/news-scraper/blob/main/data/news.md) 
+
+
+[Resources Scraper Pipeline ↗](https://github.com/liberstack/resources-scraper/blob/main/data/resources.md) 
+
+
+[YouTube Channel ↗](https://www.youtube.com/@liberstack)     
 
 
 
