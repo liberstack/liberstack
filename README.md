@@ -4,7 +4,7 @@
 [Roadmap Pack EPUB ↗](https://roadmapbook.pages.dev)     
 
 
-[Inglês Contextual EPUB ↗](https://roadmapbook.pages.dev)    
+[Inglês Contextual EPUB ↗](https://inglescontextual.pages.dev)    
 
 
 [News Scraper Pipeline ↗](https://github.com/liberstack/news-scraper/blob/main/data/news.md) 
