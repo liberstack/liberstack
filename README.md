@@ -1,10 +1,10 @@
 # Liberstack
 
 
-[EBooks ↗](https://liberstack.github.io/store)  
+[Roadmap Pack EPUB ↗](https://roadmapbook.pages.dev)     
 
 
-[Notion devnotes ↗](https://scratch-elf-170.notion.site/devnotes-4396106836c180d6abe2c1f87e5e39da)
+[Inglês Contextual EPUB ↗](https://roadmapbook.pages.dev)    
 
 
 [News Scraper Pipeline ↗](https://github.com/liberstack/news-scraper/blob/main/data/news.md) 
@@ -26,7 +26,8 @@ Meu nome é Guilherme Ribeiro, desenvolvedor com experiência em JavaScript, Pyt
 
 
 [LinkedIn ↗](https://linkedin.com/in/gribeirodev/)       
-topverbs@gmail.com
+
+topverbs@gmail.com         
 
 
 
