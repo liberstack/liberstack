@@ -4,9 +4,6 @@
 [Roadmap Pack EPUB ↗](https://roadmapbook.pages.dev)     
 
 
-[English Pack: Inglês para DEVs EPUB ↗](https://englishpack.pages.dev)    
-
-
 [News Scraper Pipeline ↗](https://github.com/liberstack/news-scraper/blob/main/data/news.md) 
 
 
