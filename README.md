@@ -17,8 +17,7 @@
 
 ## Contato / Sobre 
 
-Meu nome é Guilherme Ribeiro, desenvolvedor com experiência em JavaScript, Python e SQL (SQLite). Tenho interesse na construção de aplicações web, landing pages, SPA, automações/pipelines, APIs, análise de dados, documentação técnica e produtos digitais. Também desenvolvo e-books sobre programação e ferramentas como Git, GitHub, Markdown e Pandoc. Meu objetivo é explorar a interseção entre desenvolvimento, interfaces e criação de produtos digitais. 
-
+Meu nome é Guilherme Ribeiro, desenvolvedor com experiência em HTML, CSS, JavaScript, Node.js, Python e SQL (SQLite). Tenho interesse na construção de aplicações web, SPA, integração com APIs, automações, pipelines, análise de dados, front-end, back-end e documentação técnica. Meu objetivo é explorar a interseção entre desenvolvimento, interfaces e criação de produtos digitais. 
 
 
 
