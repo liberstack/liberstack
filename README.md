@@ -16,6 +16,22 @@
 
 
 
+
+
+
+
+--- 
+
+
+> Códigos e Projetos Open Source 💰 Considere apoiar via Pix/PicPay: `brgui86@gmail.com`
+
+ 
+[🔮Tarot ↗](https://liberstack.github.io/tarot)
+
+
+
+
+
 ## Contato / Sobre 
 
 Meu nome é Guilherme Ribeiro, desenvolvedor com experiência em HTML, CSS, JavaScript, Node.js, Python e SQL (SQLite). Tenho interesse na construção de aplicações web, SPA, integração com APIs, automações, pipelines, análise de dados, front-end, back-end e documentação técnica. Meu objetivo é explorar a interseção entre desenvolvimento, interfaces e criação de produtos digitais. 
@@ -29,15 +45,4 @@ Meu nome é Guilherme Ribeiro, desenvolvedor com experiência em HTML, CSS, Java
 
 
 topverbs@gmail.com         
-
-
-
-
---- 
-
-
-> Códigos e Projetos Open Source 💰 Considere apoiar via Pix/PicPay: `brgui86@gmail.com`
-
- 
-[🔮Tarot ↗](https://liberstack.github.io/tarot)
 
