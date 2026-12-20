@@ -5,7 +5,7 @@
 
 
 
-## Projetos 
+
 
 
 [📚Roadmap Pack EPUB ↗](https://roadmapbook.pages.dev)     
@@ -23,14 +23,7 @@
 
 
 
-
-
-## Contato 
-
-
-
-
-[LinkedIn ↗](https://linkedin.com/in/gribeirodev/)       
+[🎓LinkedIn ↗](https://linkedin.com/in/gribeirodev/)       
 
 
 
