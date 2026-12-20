@@ -1,7 +1,7 @@
 # Liberstack
 
 
-Meu nome é Guilherme Ribeiro, desenvolvedor com habilidades em HTML, CSS, JavaScript, Node.js, Python e SQL (SQLite). Tenho experiência na construção de aplicações web, SPA, integração com APIs, automações, pipelines, análise de dados, front-end, back-end, produtos digitais e documentação técnica.
+**Meu nome é Guilherme Ribeiro**, desenvolvedor com habilidades em HTML, CSS, JavaScript, Node.js, Python e SQL (SQLite). Tenho experiência na construção de aplicações web, SPA, integração com APIs, automações, pipelines, análise de dados, front-end, back-end, produtos digitais e documentação técnica.
 
 
 
@@ -47,6 +47,6 @@ topverbs@gmail.com
 --- 
 
 
-Developer | JavaScript | Python | Node.js | SQL
+> Developer | JavaScript | Python | Node.js | SQL
 
 
