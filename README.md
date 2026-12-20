@@ -41,5 +41,5 @@ topverbs@gmail.com
 > Códigos e Projetos Open Source 💰 Considere apoiar via Pix/PicPay: `brgui86@gmail.com`
 
  
-[Tarot ↗](https://liberstack.github.io/arcana-deck)
+[🔮 Tarot ↗](https://liberstack.github.io/arcana-deck)
 
