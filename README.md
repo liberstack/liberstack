@@ -1,6 +1,12 @@
 # Liberstack
 
 
+Meu nome é Guilherme Ribeiro, desenvolvedor com experiência em HTML, CSS, JavaScript, Node.js, Python e SQL (SQLite). Tenho interesse na construção de aplicações web, SPA, integração com APIs, automações, pipelines, análise de dados, front-end, back-end e documentação técnica. Meu objetivo é explorar a interseção entre desenvolvimento, interfaces e criação de produtos digitais. 
+
+
+## Projetos 
+
+
 [📚Roadmap Pack EPUB ↗](https://roadmapbook.pages.dev)     
 
 
@@ -32,9 +38,8 @@
 
 
 
-## Contato / Sobre 
+## Contato 
 
-Meu nome é Guilherme Ribeiro, desenvolvedor com experiência em HTML, CSS, JavaScript, Node.js, Python e SQL (SQLite). Tenho interesse na construção de aplicações web, SPA, integração com APIs, automações, pipelines, análise de dados, front-end, back-end e documentação técnica. Meu objetivo é explorar a interseção entre desenvolvimento, interfaces e criação de produtos digitais. 
 
 
 
