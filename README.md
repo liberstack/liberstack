@@ -14,19 +14,10 @@
 [🕷️Scraper HUB ↗](https://liberstack.github.io/scraper-hub) 
 
 
-
 [🔴YouTube Channel ↗](https://www.youtube.com/@liberstack)   
 
 
-
-
-
-
-
 [🎓LinkedIn ↗](https://linkedin.com/in/gribeirodev/)       
-
-
-
 
 
 topverbs@gmail.com         
