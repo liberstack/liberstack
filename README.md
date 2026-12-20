@@ -8,6 +8,7 @@
 
 
 
+[🔴YouTube Channel ↗](https://www.youtube.com/@liberstack)   
 
 
 
@@ -24,7 +25,6 @@ Meu nome é Guilherme Ribeiro, desenvolvedor com experiência em HTML, CSS, Java
 [LinkedIn ↗](https://linkedin.com/in/gribeirodev/)       
 
 
-[YouTube Channel ↗](https://www.youtube.com/@liberstack)   
 
 
 
