@@ -10,7 +10,9 @@
 [Resources Scraper Pipeline ↗](https://github.com/liberstack/resources-scraper/blob/main/data/resources.md) 
 
 
-[YouTube Channel ↗](https://www.youtube.com/@liberstack)     
+[Blog ↗](https://liberstack.github.io/blog)
+
+
 
 
 
@@ -22,6 +24,11 @@ Meu nome é Guilherme Ribeiro, desenvolvedor com experiência em HTML, CSS, Java
 
 
 [LinkedIn ↗](https://linkedin.com/in/gribeirodev/)       
+
+
+[YouTube Channel ↗](https://www.youtube.com/@liberstack)   
+
+
 
 topverbs@gmail.com         
 
