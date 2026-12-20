@@ -4,7 +4,7 @@
 [📚Roadmap Pack EPUB ↗](https://roadmapbook.pages.dev)     
 
 
-[🕷️Scraper HUB Pipeline ↗](https://liberstack.github.io/scraper-hub) 
+[🕷️Scraper HUB ↗](https://liberstack.github.io/scraper-hub) 
 
 
 
