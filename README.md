@@ -9,7 +9,6 @@
 
 
 
-[Blog ↗](https://liberstack.github.io/blog)
 
 
 
