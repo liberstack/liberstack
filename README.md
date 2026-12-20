@@ -4,10 +4,10 @@
 [Roadmap Pack EPUB ↗](https://roadmapbook.pages.dev)     
 
 
-[News Scraper Pipeline ↗](https://github.com/liberstack/news-scraper/blob/main/data/) 
+[News Scraper Pipeline ↗](liberstack.github.io/news-scraper) 
 
 
-[Resources Scraper Pipeline ↗](https://github.com/liberstack/resources-scraper/blob/main/data/) 
+[Resources Scraper Pipeline ↗](liberstack.github.io/resources-scraper) 
 
 
 [Blog ↗](https://liberstack.github.io/blog)
