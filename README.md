@@ -1,10 +1,10 @@
 # Liberstack
 
 
-[Roadmap Pack EPUB📚 ↗](https://roadmapbook.pages.dev)     
+[📚Roadmap Pack EPUB ↗](https://roadmapbook.pages.dev)     
 
 
-[Scraper HUB Pipeline🕷️ ↗](https://liberstack.github.io/scraper-hub) 
+[🕷️Scraper HUB Pipeline ↗](https://liberstack.github.io/scraper-hub) 
 
 
 
