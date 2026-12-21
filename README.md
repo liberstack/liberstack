@@ -17,7 +17,7 @@
 [🔴YouTube Channel ↗](https://www.youtube.com/@liberstack)   
 
 
-[🎓LinkedIn ↗](https://linkedin.com/in/gribeirodev/)       
+[🎓LinkedIn ↗](https://linkedin.com/in/gribeirodev)       
 
 
 topverbs@gmail.com         
