@@ -34,3 +34,9 @@ topverbs@gmail.com
 > Developer | JavaScript | Python | Node.js | SQL
 
 
+---
+
+
+
+> Códigos e Projetos Open Source 💰 Considere apoiar via Pix/PicPay: `brgui86@gmail.com`
+
