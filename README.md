@@ -7,11 +7,7 @@
 
 
 
-[📚Roadmap Pack EPUB ↗](https://roadmapbook.pages.dev) | [🔴YouTube Channel ↗](https://www.youtube.com/@liberstack) | [🎓LinkedIn ↗](https://linkedin.com/in/gribeirodev) | topverbs@gmail.com         
-
-
-
-## 📌 Projetos 
+[📚Roadmap Pack EPUB ↗](https://roadmapbook.pages.dev) | [🕷️Scraper HUB ↗](https://liberstack.github.io/scraper-hub) | [🔴YouTube Channel ↗](https://www.youtube.com/@liberstack) | [🎓LinkedIn ↗](https://linkedin.com/in/gribeirodev) | topverbs@gmail.com         
 
 
 
@@ -19,7 +15,9 @@
 
 
 
-[Sales Scraper ↗](https://github.com/liberstack/sales-scraper) | [Conferência de Planilhas ↗](https://github.com/liberstack/conferencia-planilhas) | [Shop CRUD Python ↗](https://github.com/liberstack/shop-crud-py) | [SPA Dashboard ↗](https://github.com/liberstack/spa-dashboard) | [Movie API app ↗](https://github.com/liberstack/movie-app) | [BH Mapa Verde ↗](https://github.com/liberstack/bh-mapa-verde)
+
+
+
 
 
 
