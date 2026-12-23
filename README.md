@@ -25,6 +25,12 @@ topverbs@gmail.com
 ## 📌 Códigos e Projetos 
 
 
+
+Sales Scraper — ferramenta de coleta e extração de dados comerciais com Python; Conferência de Planilhas — aplicação para comparação e identificação de divergências em planilhas; Shop CRUD Python — sistema CRUD para gerenciamento de produtos e operações de cadastro, consulta, edição e exclusão; SPA Dashboard — interface web de página única desenvolvida com JavaScript; Movie API App — aplicação de consulta e exibição de filmes integrada a uma API externa; BH Mapa Verde — mapa interativo desenvolvido com JavaScript e Leaflet, com localização de parques e áreas verdes de Belo Horizonte.
+
+
+
+
 [Sales Scraper ↗](https://github.com/liberstack/sales-scraper)
 
 [Conferência de Planilhas ↗](https://github.com/liberstack/conferencia-planilhas)
