@@ -7,6 +7,14 @@
 
 
 
+
+
+
+
+
+
+
+
 [📚Roadmap Pack EPUB ↗](https://roadmapbook.pages.dev) | [🕷️Scraper HUB ↗](https://liberstack.github.io/scraper-hub) | [🔴YouTube Channel ↗](https://www.youtube.com/@liberstack) | [🎓LinkedIn ↗](https://linkedin.com/in/gribeirodev) | topverbs@gmail.com         
 
 
@@ -36,4 +44,6 @@
 
 
 > Códigos e Projetos Open Source 💰 Considere apoiar via Pix/PicPay: `brgui86@gmail.com`
+
+
 
