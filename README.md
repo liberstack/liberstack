@@ -31,17 +31,7 @@ Sales Scraper — ferramenta de coleta e extração de dados comerciais com Pyth
 
 
 
-[Sales Scraper ↗](https://github.com/liberstack/sales-scraper)
-
-[Conferência de Planilhas ↗](https://github.com/liberstack/conferencia-planilhas)
-
-[Shop CRUD Python ↗](https://github.com/liberstack/shop-crud-py)
-
-[SPA Dashboard ↗](https://github.com/liberstack/spa-dashboard)
-
-[Movie API app ↗](https://github.com/liberstack/movie-app)
-
-[BH Mapa Verde ↗](https://github.com/liberstack/bh-mapa-verde)
+[Sales Scraper ↗](https://github.com/liberstack/sales-scraper) | [Conferência de Planilhas ↗](https://github.com/liberstack/conferencia-planilhas) | [Shop CRUD Python ↗](https://github.com/liberstack/shop-crud-py) | [SPA Dashboard ↗](https://github.com/liberstack/spa-dashboard) | [Movie API app ↗](https://github.com/liberstack/movie-app) | [BH Mapa Verde ↗](https://github.com/liberstack/bh-mapa-verde)
 
 
 
