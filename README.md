@@ -24,7 +24,7 @@
 
 
 
-**Tecnologias:** Python, JavaScript, TypeScript, Node.js, SQL, SQLite, Flask, HTML5, CSS3, JSON, Markdown, Git, GitHub, GitHub Actions, APIs REST, Web Scraping, BeautifulSoup, Requests, Pandas, OpenPyXL, CSV, Leaflet, Three.js, Chart.js, Hash Routing, ES Modules, Workers KV, Cloudflare, Flutter e Dart. Experiência prática com CRUD, autenticação por tokens, integração com APIs, coleta e processamento de dados, automação de pipelines, análise de SEO, manipulação de planilhas, dashboards, aplicações SPA, visualização de dados e desenvolvimento de ferramentas desktop e interfaces web.
+**Tecnologias:** Python, JavaScript, TypeScript, Node.js, SQL, SQLite, Flask, HTML5, CSS3, JSON, Markdown, Git, GitHub, GitHub Actions, APIs REST, Web Scraping, BeautifulSoup, Requests, Pandas, OpenPyXL, CSV, Leaflet, Three.js, Chart.js, Hash Routing, ES Modules, Workers KV, Cloudflare, Flutter e Dart. Experiência com CRUD, autenticação por tokens, integração com APIs, coleta e processamento de dados, automação de pipelines, análise de SEO, manipulação de planilhas, dashboards, aplicações SPA, visualização de dados e desenvolvimento de ferramentas desktop e interfaces web.
 
 
 
