@@ -15,7 +15,7 @@
 
 
 
-[📚Roadmap Pack EPUB ↗](https://roadmapbook.pages.dev) | [🔴YouTube Channel ↗](https://www.youtube.com/@liberstack) | [🎓LinkedIn ↗](https://linkedin.com/in/gribeirodev) | topverbs@gmail.com         
+[📚Roadmap Pack ↗](https://roadmapbook.pages.dev) | [🔴YouTube Channel ↗](https://www.youtube.com/@liberstack) | [🎓LinkedIn ↗](https://linkedin.com/in/gribeirodev) | topverbs@gmail.com         
 
 
 
